@@ -1,0 +1,1 @@
+output reg signed [31:0] acc
